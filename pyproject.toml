@@ -1,0 +1,25 @@
+[project]
+name = "flood"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Deben24", email = "debbaniya227@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "mcp[cli]>=2.1.1",
+    "numpy>=2.5.2",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.0",
+    "selenium>=4.47.0",
+    "streamlit>=1.62.0",
+]
+
+[project.scripts]
+flood = "flood:main"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
